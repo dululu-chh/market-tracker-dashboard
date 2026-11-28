@@ -1,0 +1,143 @@
+{
+  "retrieved_at": "2026-11-28T14:54:41.089308",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+          "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 28 Nov 2026 13:36:36 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 28 Nov 2026 10:34:58 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+          "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+          "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 28 Nov 2026 14:10:01 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "阿富汗炸藥倉庫爆炸 鄰近學校7死近百人受傷",
+          "summary": "阿富汗神學士（Taliban）政權表示，該國東北部庫納爾省（Kunar）的一所學校附近今（28）日發生爆炸事件，造成7名學生死亡以及近百人受傷。  《路透》報導，神學士政權內...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5656835",
+          "published": "Sat, 28 Nov 2026 22:26:42 +0800",
+          "keywords": []
+        },
+        {
+          "title": "法國極右翼領袖對歐盟預算高談闊論 遭馬克宏批評傲慢",
+          "summary": "有望在明年法國總統大選勝出的極右翼政黨「國民聯盟」（NR）領袖勒班（Marine Le Pen），批評歐盟試圖趕在法國選舉前通過2028至2034年預算的作法。此舉罕見引來法國...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5656827",
+          "published": "Sat, 28 Nov 2026 22:19:16 +0800",
+          "keywords": []
+        },
+        {
+          "title": "煽惑信徒絕食「見耶穌」 肯亞邪教領袖判刑200年後再獲罪",
+          "summary": "肯亞震驚國際、被稱為「沙卡赫拉森林大屠殺」（Shakahola forest massacre）的邪教集體死亡案再有新判決，煽惑信徒藉由絕食來「見到耶穌」的邪教領袖瑪肯西（Pa...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5656724",
+          "published": "Sat, 28 Nov 2026 21:06:32 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
