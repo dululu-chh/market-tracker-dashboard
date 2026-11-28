@@ -1,0 +1,149 @@
+{
+  "retrieved_at": "2026-11-28T21:59:46.049287",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+          "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 28 Nov 2026 18:01:05 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+          "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 28 Nov 2026 16:53:20 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 28 Nov 2026 10:34:58 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "英國福利服務遭網攻　歐美資安事件接連傳出",
+          "summary": "英國政府就業暨養老金事務部今天表示，遭到網路攻擊後，已暫停部分線上服務。這個負責管理英國3300億英鎊社會福利體系的部門，成為近期歐美接連傳出資安事件的最新案例。  綜合路透社和英國「金融時...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5657082",
+          "published": "Sun, 29 Nov 2026 05:36:04 +0800",
+          "keywords": []
+        },
+        {
+          "title": "美擴大管制 輝達B300伺服器在中國貴4倍",
+          "summary": "〔編譯魏國金／綜合報導〕紐約郵報報導，中國網路出現兜售輝達先進B300伺服器的影片，要價一台三百萬美元（逾台幣九九〇〇萬），比美國售價貴四倍以上。一名中國高階晶片交易商說，隨著輝達執行長黃仁勳爆出疑似間諜外遇醜聞，美國擴大晶片出口管制，輝達晶片供應料將緊縮，預期未來兩個月該款伺服器價格恐飆至四五〇萬…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1780287",
+          "published": "Sun, 29 Nov 2026 05:30:00 +0800",
+          "keywords": [
+            "晶片"
+          ]
+        },
+        {
+          "title": "美空軍遭駭 機敏戰略危急",
+          "summary": "旗艦雲端系統遭入侵 干擾工作排程與調度 〔編譯林家宇／綜合報導〕路透報導，美國空軍旗艦雲端系統「雲端一號」（Cloud One）驚傳遭駭客入侵，對機敏戰略、人事及後勤資料造成巨大危害，凸顯出人工智慧（AI）高速發展之際，電腦與網路資訊安全所面臨的嚴峻考驗。 人事及後勤資料造成巨大危害 二〇一七…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1780284",
+          "published": "Sun, 29 Nov 2026 05:30:00 +0800",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
