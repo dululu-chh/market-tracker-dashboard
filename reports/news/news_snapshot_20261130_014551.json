@@ -1,0 +1,141 @@
+{
+  "retrieved_at": "2026-11-30T01:45:50.858574",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+          "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+          "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 29 Nov 2026 14:47:03 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Switzerland votes to ease strict arms export rules",
+          "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+          "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 29 Nov 2026 14:09:46 GMT",
+          "keywords": []
+        },
+        {
+          "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+          "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+          "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 29 Nov 2026 23:19:35 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "以色列組閣陷僵局 專家憂以總理恐再燃以伊戰火延續權力",
+          "summary": "以色列10月27日舉行國會大選，總理納坦雅胡所屬陣營取得的席次遠低於維持執政所需的61席，前國防軍參謀總長艾森科特（Gadi Eisenkot）被任命籌組新政府。納坦雅胡29日...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5657922",
+          "published": "Mon, 30 Nov 2026 09:36:58 +0800",
+          "keywords": []
+        },
+        {
+          "title": "接受習近平邀請 金正恩將出訪中國",
+          "summary": "中國共產黨中央委員會對外聯絡部發言人，今（30日）表示在中共中央總書記、中國國家主席習近平邀請之下，北韓領導人金正恩將前往中國展開國事訪問。  據了解，金正恩在之前謠傳死訊時...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5657942",
+          "published": "Mon, 30 Nov 2026 09:34:44 +0800",
+          "keywords": []
+        },
+        {
+          "title": "執政黨慘敗！西班牙大選結果出爐 極右翼恐入閣寫歷史",
+          "summary": "西班牙中右翼「人民黨」（People's Party）29日贏得國會選舉，預料將與極右翼「民聲黨」（Vox）組成掌握國會多數席次的聯合政府。外媒指出，這將是自20世紀西班牙獨裁者...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5657883",
+          "published": "Mon, 30 Nov 2026 09:28:00 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
