@@ -1,0 +1,141 @@
+{
+  "retrieved_at": "2026-11-30T10:55:25.074236",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Kim Jong Un to visit China, says state media",
+          "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+          "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 30 Nov 2026 09:53:36 GMT",
+          "keywords": []
+        },
+        {
+          "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+          "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+          "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 30 Nov 2026 10:37:42 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+          "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+          "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 30 Nov 2026 06:29:34 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "印尼總統控前警察總長涉叛國 密謀政變甚至企圖暗殺",
+          "summary": "印尼總統普拉伯沃（Prabowo Subianto）29日指控前警察總長利斯蒂奧（Listyo Sigit Prabowo）策劃陰謀，企圖動搖政府、將他趕下台，甚至試圖殺害他。...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5658498",
+          "published": "Mon, 30 Nov 2026 18:42:44 +0800",
+          "keywords": []
+        },
+        {
+          "title": "在重慶大學城遠端投放反共標語 中國異議人士戚洪獲英國言論自由獎",
+          "summary": "《美國之音》報導，2025年8月底在重慶大學城遠端投放反共標語、隨後流亡英國的中國異議人士戚洪，11月25日在倫敦獲英國言論自由組織「審查指數」（Index on Censor...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5658632",
+          "published": "Mon, 30 Nov 2026 18:06:45 +0800",
+          "keywords": []
+        },
+        {
+          "title": "川普宣布著手制定法案 要讓好萊塢、影視娛樂製作回流本土",
+          "summary": "美國總統川普29日在真實社群宣布，正努力制定法規，將電影、電視和娛樂的拍攝和製作工作帶回美國本土，減少影視產業近年因稅收優待紛紛選擇赴海外拍攝的現象。  路透指出，考量到加...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5658534",
+          "published": "Mon, 30 Nov 2026 17:49:23 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
