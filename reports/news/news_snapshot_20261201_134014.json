@@ -1,0 +1,141 @@
+{
+  "retrieved_at": "2026-12-01T13:40:12.718670",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+          "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+          "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 01 Dec 2026 13:30:56 GMT",
+          "keywords": []
+        },
+        {
+          "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+          "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+          "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 01 Dec 2026 12:57:05 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Duterte defence dismiss death squad accusations as 'folklore'",
+          "summary": "Defence lawyers for the former Philippine president question the existence of a  death squad in the city where he was once mayor.",
+          "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 01 Dec 2026 12:24:00 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "反制美國海上封鎖 伊朗革命衛隊：鎖定軍事民用目標",
+          "summary": "伊朗革命衛隊海軍一名高階官員今（1）日表示，為了反制美國的海上封鎖，伊朗已擬定行動計畫，近期就會付諸實行，美國的軍事及民用目標都可能成為報復對象。  《路透》報導，革命衛隊海...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659942",
+          "published": "Tue, 01 Dec 2026 21:25:26 +0800",
+          "keywords": []
+        },
+        {
+          "title": "日本「書道」申遺成功 成為第24項非物質文化遺產",
+          "summary": "日本文化廳今天表示，聯合國教育、科學及文化組織（UNESCO）正在中國廈門召開政府間委員會會議，已決議將日本政府申請的「書道」列入非物質文化遺產名錄。這是日本繼2024年「傳統釀酒技藝」後，...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659933",
+          "published": "Tue, 01 Dec 2026 21:04:41 +0800",
+          "keywords": []
+        },
+        {
+          "title": "日本19歲「溫柔」女大生遭推落軌道亡！青梅竹馬悲慟難接受",
+          "summary": "11月30日，就讀日本千葉縣四街道市的19歲大一學生簗瀨遙，在JR總武快速線馬喰町站（位於東京都中央區）遭電車撞擊身亡。據友人表示，她生前「對誰都很溫柔」，認識她的人都難以接受這...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659946",
+          "published": "Tue, 01 Dec 2026 20:37:32 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
