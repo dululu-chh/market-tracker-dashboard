@@ -1,0 +1,147 @@
+{
+  "retrieved_at": "2026-12-02T12:10:34.234860",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+          "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+          "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 02 Dec 2026 09:37:40 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+          "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+          "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 02 Dec 2026 00:23:36 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+          "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 02 Dec 2026 10:18:44 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "印尼東部巴布亞省縱火案6死 不排除與當地獨立運動有關",
+          "summary": "值此當地緊張情勢隨著巴布亞島（Papua，即新幾內亞島，New Guinea）西部（西巴布亞）宣布脫離荷蘭獨立滿65年之際，這個動盪頻仍的地區2日有數十棟建築遭不明人士縱火，造...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661045",
+          "published": "Wed, 02 Dec 2026 18:59:30 +0800",
+          "keywords": []
+        },
+        {
+          "title": "金融時報揭英國大學仰賴中生撐營收 20個碩士班中生占比破9成",
+          "summary": "英國金融時報報導，在英國政府限縮部分國家學生簽證、迫使大學縮減外籍生招生的壓力下，英國高等學府為維持營收，正日益依賴中國留學生。根據英國高等教育統計局（HESA）最新公布的2...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661067",
+          "published": "Wed, 02 Dec 2026 18:31:57 +0800",
+          "keywords": []
+        },
+        {
+          "title": "想見媽推人落軌奪命！中國留學生室友曝︰他媽案發3天前來過日本",
+          "summary": "在日本就讀語言學校的中國20歲留學生張雨軒，11月30日晚間在東京JR馬喰町車站，隨機犯案，將不認識的19歲女大生推落軌道致死。張雨軒被捕後供稱，犯案動機是「想見在中國媽媽」；不...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660957",
+          "published": "Wed, 02 Dec 2026 18:27:55 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
