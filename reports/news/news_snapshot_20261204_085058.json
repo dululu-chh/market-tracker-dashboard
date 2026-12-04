@@ -1,0 +1,144 @@
+{
+  "retrieved_at": "2026-12-04T08:50:56.041790",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 07:16:32 GMT",
+          "keywords": [
+            "AI",
+            "NVIDIA"
+          ]
+        },
+        {
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+          "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+          "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 04:38:48 GMT",
+          "keywords": []
+        },
+        {
+          "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+          "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 07:12:22 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "GTA 6出現「青天白日滿地紅」！中國玩家「舉報」直播平台恐被禁",
+          "summary": "全球現象級遊戲《GTA 6》遊戲場景出現台灣的青天白日旗幟、未懸掛中國五星旗，遭多名中國玩家舉報「涉台錯誤標識」。中國主流短影音平台抖音、B站等收緊相關遊戲直播的審核。  《...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5663157",
+          "published": "Fri, 04 Dec 2026 16:48:54 +0800",
+          "keywords": []
+        },
+        {
+          "title": "自由說新聞》中國經濟有多慘？直擊昔「世界工廠」變這樣！倒閉潮竟燒到這",
+          "summary": "【更多內容  請見影片】 訂閱【自由追新聞】 全新的視界！新聞話題不漏接，快訂閱YouTube 【自由追新聞】，記得開啟小鈴鐺哦！…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5663154",
+          "published": "Fri, 04 Dec 2026 16:32:00 +0800",
+          "keywords": []
+        },
+        {
+          "title": "印尼巴布亞獨立運動引發衝突 警方：至少62死69傷",
+          "summary": "印尼國家警察今天表示，印尼最東端的巴布亞（Papua）地區及其他地區於1日和2日爆發暴力衝突，兩天內至少造成62人死亡、69人受傷。  法新社報導，國家警察發言人強尼（Johnny Is...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5663073",
+          "published": "Fri, 04 Dec 2026 16:19:33 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
