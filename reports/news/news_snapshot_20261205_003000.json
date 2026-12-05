@@ -1,0 +1,146 @@
+{
+  "retrieved_at": "2026-12-05T00:29:59.936568",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Five killed in explosion at Russian nuclear centre, officials say",
+          "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 18:19:52 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 21:13:36 GMT",
+          "keywords": [
+            "AI",
+            "NVIDIA"
+          ]
+        },
+        {
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 22:26:29 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "美軍F-16墜毀荷姆茲海峽！ 飛行員彈射獲無人艇救起",
+          "summary": "美軍一架單座F-16戰機週五（4日）在荷姆茲海峽上空執行例行巡邏任務時墜毀。所幸飛行員及時安全彈射逃生，並由一艘美軍無人艇協助救起；美方官員與美國總統川普均證實飛行員平安，失事原...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5663577",
+          "published": "Sat, 05 Dec 2026 08:13:11 +0800",
+          "keywords": []
+        },
+        {
+          "title": "最高法院放行！德州胡德堡槍手週六伏法 美軍65年來首例槍決",
+          "summary": "美國前陸軍精神科醫師哈桑（Nidal Hasan）2009年在德州胡德堡軍事基地（Fort Hood）槍殺13人，遭判處死刑。美國最高法院週五（4日）無異議駁回他暫緩執行的聲請，...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5663568",
+          "published": "Sat, 05 Dec 2026 07:44:29 +0800",
+          "keywords": []
+        },
+        {
+          "title": "彈劾審判半年 菲副總統首出庭",
+          "summary": "否認財產來源不明 控訴參院盟友遭迫害 〔編譯管淑平／綜合報導〕菲律賓副總統、前總統之女薩拉．杜特蒂（Sara Duterte）四日首度在其彈劾案審判出庭作證，為她遭指控的「不明來源財產」辯護。她指控這場彈劾案是政治迫害，目的在排除她參選二〇二八年總統大選的機會。 控訴與二〇二八年選舉有關 目前…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1781099",
+          "published": "Sat, 05 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
