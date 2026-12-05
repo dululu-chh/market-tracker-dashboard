@@ -1,0 +1,141 @@
+{
+  "retrieved_at": "2026-12-05T23:43:49.071609",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 05 Dec 2026 23:09:51 GMT",
+          "keywords": []
+        },
+        {
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+          "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 05 Dec 2026 10:04:08 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "美軍65年首次執行死刑 胡德堡13死槍擊案凶手伏法",
+          "summary": "前美國陸軍少校哈桑（Nidal Hasan）2009年為了報復美國主導的伊拉克與阿富汗戰爭，在德州胡德堡（Fort Hood）開槍殺害13人，成為美國軍事基地史上最嚴重槍擊事件。...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5664322",
+          "published": "Sun, 06 Dec 2026 07:40:07 +0800",
+          "keywords": []
+        },
+        {
+          "title": "瓦爾茲將重返白宮任新聞秘書 駐聯合國期間挺台國際參與",
+          "summary": "美國總統川普宣布，美國駐聯合國大使瓦爾茲將於明年1月轉任白宮新聞秘書；面對將由民主黨掌控的國會新局面，川普急需一位能強勢為政府辯護的代言人，曾任國安顧問的瓦爾茲從紐約重返華府，顯示他已回歸川...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5664316",
+          "published": "Sun, 06 Dec 2026 06:55:57 +0800",
+          "keywords": []
+        },
+        {
+          "title": "川普預告140億對台軍售 將做決定",
+          "summary": "〔編譯林家宇／綜合報導〕美國總統川普四日在隆納．雷根總統圖書館出席公開活動時表示，雖然美國仍擁有史上最強大的軍事力量，但中國正以空前速度擴張軍備，美國若要維持領先地位，國會必須核准二〇二七年高達一．五兆美元的國防預算。另被問及延宕至今的一四〇億美元對台軍售，川普僅表示「我們將做出決定」。  促國…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1781229",
+          "published": "Sun, 06 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
