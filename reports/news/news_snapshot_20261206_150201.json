@@ -1,0 +1,141 @@
+{
+  "retrieved_at": "2026-12-06T15:02:00.016312",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+          "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 10:51:18 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+          "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 12:17:02 GMT",
+          "keywords": []
+        },
+        {
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "鄰近台灣海域爆發衝突！菲控中國海警水砲襲菲艦、11度危險切入",
+          "summary": "菲律賓與中國在鄰近台灣的呂宋島（Luzon）北部外海爆發新一輪海上衝突！菲方5日指控中國海警船兩度朝菲國巡邏艦發射水砲，並進行危險操作，企圖掩護1艘在菲律賓海域作業的中國科學...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5664980",
+          "published": "Sun, 06 Dec 2026 22:58:49 +0800",
+          "keywords": []
+        },
+        {
+          "title": "失蹤逾12年！馬航MH370今起重啟搜索 找到一塊殘骸能拿23億！",
+          "summary": "馬來西亞航空MH370客機失蹤逾12年，商業海事勘探公司「海洋無限」（Ocean Infinity）宣布今天（6日）開始在南印度洋重啟搜索行動，對剩下尚未排查的海域展開作業。 ...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5664930",
+          "published": "Sun, 06 Dec 2026 22:33:54 +0800",
+          "keywords": []
+        },
+        {
+          "title": "Windows XP藍天綠地經典桌布拍攝者癌逝 享壽84歲",
+          "summary": "Windows XP系統的使用者對藍天白雲配上綠草地的預設桌布一定不陌生，它普遍被視為史上觀看次數最多的照片，其拍攝者歐里爾已於上月去世，享壽84歲。  「舊金山紀事報」（San Fra...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5664912",
+          "published": "Sun, 06 Dec 2026 22:07:59 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
