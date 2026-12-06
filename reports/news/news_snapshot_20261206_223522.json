@@ -1,0 +1,143 @@
+{
+  "retrieved_at": "2026-12-06T22:35:20.754724",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+          "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 10:51:18 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+          "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 18:02:44 GMT",
+          "keywords": []
+        },
+        {
+          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+          "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 16:45:33 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "「現代外交」分析平台︰1年半以內 日本恐成東亞危機爆發點",
+          "summary": "〔國際新聞中心／綜合報導〕日本首相高市早苗發表「台灣有事」恐構成日本「存亡危機事態」屆滿一週年之際，日本和中國的關係持續低迷。在十一月深圳亞太經濟合作會議（APEC）峰會上，中國國家主席習近平與美國總統川普並肩而坐，高市卻遠隔七席之外，成為唯一未與習會晤的主要領袖；中國本月甚至出動轟炸機與偵察機，飛…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1781333",
+          "published": "Mon, 07 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        },
+        {
+          "title": "中國非法海外警察據點 4年暴增12倍",
+          "summary": "〔國際新聞中心／綜合報導〕西班牙人權組織「保護衛士」（Safeguard Defenders）最新報告揭露，中國持續大幅擴張非法海外警察站網絡，全球據點較二〇二二年暴增十二倍；渥太華雖已啟動「外國影響力透明登記制度」，但實際登記者僅十餘人，且至今無人遭起訴，引發跨黨派國會議員與學者專家抨擊。 外國…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1781334",
+          "published": "Mon, 07 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        },
+        {
+          "title": "近台灣海域╱呂宋島北部外海 菲控中射水砲",
+          "summary": "2小時內11次危險切入 〔國際新聞中心／綜合報導〕菲律賓與中國在鄰近台灣的呂宋島（Luzon）北部外海爆發新一輪海上衝突！菲方五日指控中國海警船兩度朝菲國巡邏艦發射水砲，並進行危險操作，企圖掩護一艘在菲律賓海域作業的中國科學研究船，凸顯菲中緊張情勢持續向靠近台灣的海域外溢。 菲中緊張情勢 朝台灣…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1781332",
+          "published": "Mon, 07 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
