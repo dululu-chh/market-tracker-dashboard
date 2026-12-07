@@ -1,0 +1,147 @@
+{
+  "retrieved_at": "2026-12-07T14:42:16.932903",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+          "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 07 Dec 2026 12:48:42 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+          "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 07 Dec 2026 10:49:32 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+          "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+          "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 07 Dec 2026 10:47:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "美國防部長：強化第一島鏈拒止防禦 劍指中國擴張",
+          "summary": "美國戰爭部長（國防部長）赫格塞斯5日在加州舉行的年度「雷根國防論壇」上發表演說重申，美國正在太平洋地區，特別是針對中國，採取一種「堅定、明確但又低調」的策略，最終目標是實現「體...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5665927",
+          "published": "Mon, 07 Dec 2026 22:35:21 +0800",
+          "keywords": []
+        },
+        {
+          "title": "澤倫斯基稱俄軍戰場處境「數年來最弱」 促華府施壓莫斯科",
+          "summary": "目前正在英國訪問的烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天表示，俄羅斯目前在戰場上的處境是「數年來最弱」，並敦促華府向莫斯科施壓。  法新社報導，澤倫斯基在倫敦舉...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5665922",
+          "published": "Mon, 07 Dec 2026 22:27:15 +0800",
+          "keywords": []
+        },
+        {
+          "title": "希臘巴林宣布成立友好國家小組 逾20國聯手推動航行自由",
+          "summary": "希臘與巴林今（7）日宣布在聯合國成立一個由逾20個國家組成的「友好國家小組」（Group of Friends），推動從紅海到荷姆茲海峽（Strait of ​Hormuz）的航...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5665914",
+          "published": "Mon, 07 Dec 2026 22:26:11 +0800",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
