@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-09T01:36:09.003926",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+          "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Far right takes power in German state for first time since World War Two",
+          "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 16:56:50 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 18:58:15 GMT",
+          "keywords": [
+            "NVIDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "川普嗆美軍撤出歐洲！北約秘書長仍力挺：完全信任",
+          "summary": "美國總統川普日前警告，若美國政府停擺，將撤走部署在歐洲及北大西洋公約組織（NATO）的美軍。對此，北約秘書長呂特（Mark Rutte）8日強調，他仍對川普政府抱持「完全的信任」...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5667228",
+          "published": "Wed, 09 Dec 2026 09:31:25 +0800",
+          "keywords": []
+        },
+        {
+          "title": "不選總統了！37歲AOC宣布2028轉戰美聯邦參議員 擬接棒大老舒默",
+          "summary": "美國紐約州民主黨籍聯邦眾議員歐加修—寇蒂茲（Alexandria Ocasio-Cortez，簡稱AOC）8日透過影片宣布，2028年將投入聯邦參議員選戰，角逐即將退休的參議...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5667129",
+          "published": "Wed, 09 Dec 2026 09:15:46 +0800",
+          "keywords": []
+        },
+        {
+          "title": "報復！阿富汗空襲巴基斯坦釀24死傷 控訓練「伊斯蘭國」武裝分子",
+          "summary": "阿富汗國防部9日證實，阿富汗部隊對巴基斯坦俾路支省（Balochistan）發動空襲，以報復巴基斯坦7日晚間的攻擊行動，造成24名巴基斯坦情報官員及軍事人員死傷。  路透報導...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5667188",
+          "published": "Wed, 09 Dec 2026 08:54:07 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
