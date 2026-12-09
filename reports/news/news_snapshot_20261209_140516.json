@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-09T14:05:14.806528",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+          "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 12:49:43 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+          "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 10:33:42 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+          "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+          "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 13:57:36 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "燃料告急！伊朗全國放假一天 美再下重手：經濟正加速崩潰",
+          "summary": "伊朗能源供應因戰事日益吃緊，政府宣布9日全國放假一天，以節省燃料。美國財政部長貝森特表示，在美國的經濟施壓下，伊朗已無法出口石油，經濟正加速崩潰，預估到明年3月為止，伊朗經濟產...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5668261",
+          "published": "Wed, 09 Dec 2026 21:55:19 +0800",
+          "keywords": []
+        },
+        {
+          "title": "台灣「這家」動畫代理商訂閱全球第3 日網封「御宅界台積電」",
+          "summary": "日本資深聲優緒方惠美日前評論日本首相高市早苗「台灣有事」言論，導致日中關係惡化，業界許多人丟掉中國工作，引發台日全網炎上。儘管緒方惠美刪文，向台灣人致歉，輿論仍持續延燒。日網推主...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5668119",
+          "published": "Wed, 09 Dec 2026 21:53:07 +0800",
+          "keywords": [
+            "台積電"
+          ]
+        },
+        {
+          "title": "普廷年度直播問答將登場！俄民眾最想問：仗何時打完？",
+          "summary": "俄羅斯總統普廷的年度年終記者會兼直播call-in問答「直接連線」（direct line）10日登場，普廷將在長達數小時的節目中接受來自全國各地民眾的提問並做出答覆。根據民調...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5668237",
+          "published": "Wed, 09 Dec 2026 21:28:40 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
