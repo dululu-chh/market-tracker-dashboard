@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-10T21:48:15.749177",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+          "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 21:05:53 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+          "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 19:23:11 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+          "summary": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
+          "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 10 Dec 2026 19:28:58 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "終結尼坦雅胡時代　前參謀總長艾森科特任以色列總理",
+          "summary": "以色列前參謀總長艾森科特今天在國會信任投票中勝出，取代尼坦雅胡出任總理，終結這位政壇老將的掌權局面；但他所領導的少數政府基礎脆弱，在國內外都面臨艱鉅挑戰。  路透社報導，66歲的艾森科特（G...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5669555",
+          "published": "Fri, 11 Dec 2026 05:36:03 +0800",
+          "keywords": []
+        },
+        {
+          "title": "黛安娜王妃「復仇洋裝」2.34億元 超越夢露禮服拍賣紀錄",
+          "summary": "已故英國黛安娜王妃的知名「復仇洋裝」9日在紐約蘇富比拍賣會上以720萬美元（約2.34億台幣）成交，創下禮服拍賣最高價紀錄，遠超過原先30萬美元的估價。 這件黑色露肩及膝禮服因黛安娜於1994年6月29日穿著出席晚宴而聞名。同日晚間，現任國王查爾斯三世在電視專訪中承認婚姻不忠，隔天黛安娜與這套禮服…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1781853",
+          "published": "Fri, 11 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        },
+        {
+          "title": "魯比歐未排除2028競選",
+          "summary": "〔編譯林家宇／綜合報導〕美國共和黨期中選舉大敗後，黨內浮現勸進國務卿魯比歐角逐二〇二八年總統大位聲浪。魯比歐九日在國務院年終記者會上表示，自己熱愛目前在政府的職務和工作，短期內沒有去職打算，但未排除競選總統可能性。 短期內不會辭去國務卿 魯比歐在記者會中被問及「是否會在川普政府做滿任期？」時，先…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1781849",
+          "published": "Fri, 11 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
