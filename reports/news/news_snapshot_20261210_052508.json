@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-10T05:25:07.287242",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+          "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 21:41:34 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+          "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 19:25:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 21:02:37 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "哥倫比亞傳無人機攻擊 總統座機遇襲、另起攻擊釀3死12傷",
+          "summary": "哥倫比亞總統艾思普雷雅今天表示，他在視察暴力衝突頻傳的西南部時，座機直升機遭無人機攻擊，所幸攻擊未遂，但無人機墜落造成1死、1重傷。總統隨後下令派遣軍隊前往當地加強維安。  法新社報導，...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5668769",
+          "published": "Thu, 10 Dec 2026 13:01:18 +0800",
+          "keywords": []
+        },
+        {
+          "title": "美擬在格陵蘭增建2座軍事基地 總理曝尚不清楚美方規劃",
+          "summary": "美國與格陵蘭9月簽署1項安全協議，計畫在格陵蘭興建2座新軍事基地，它們預計分別設於格陵蘭南部的納沙斯瓦哥（Narsarsuaq），以及東部的梅斯特斯維（Mestersvig）。...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5668634",
+          "published": "Thu, 10 Dec 2026 12:12:38 +0800",
+          "keywords": []
+        },
+        {
+          "title": "納坦雅胡恐下台！以色列前參謀總長獲關鍵支持 國會今表決",
+          "summary": "以色列前參謀總長艾森科特（Gadi Eisenkot）9日與極端正統派猶太政黨達成聯合執政協議，對方將加入他籌組的新政府。艾森科特可望在本週國會關鍵表決中取代現任總理納坦雅胡（B...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5668525",
+          "published": "Thu, 10 Dec 2026 12:11:12 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
