@@ -1,0 +1,147 @@
+{
+  "retrieved_at": "2026-12-14T00:36:37.705790",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 20:59:41 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+          "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 10:38:08 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+          "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 13 Dec 2026 19:02:42 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "塞爾維亞炸藥廠爆炸增至14死！當局下令加強重要國防設施維安",
+          "summary": "塞爾維亞首都貝爾格勒郊區一座炸藥工廠12日凌晨發生連環爆炸，造成14人死亡、逾1700人受傷，並導致數百棟民宅嚴重受損。塞爾維亞當局13日宣布，將加強重要國防設施的安全戒備。 ...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5671880",
+          "published": "Mon, 14 Dec 2026 08:00:04 +0800",
+          "keywords": []
+        },
+        {
+          "title": "布局2028！范斯稱全球主義時代結束 力推經濟愛國主義",
+          "summary": "首次上稿 12-13 22:50更新時間 12-14 06:43 美國副總統范斯（JD Vance）12日在20國集團（G20）領袖峰會前夕，向美國企業領袖宣示「全球主義的...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5671820",
+          "published": "Mon, 14 Dec 2026 06:43:54 +0800",
+          "keywords": []
+        },
+        {
+          "title": "德國地球科學研究中心：中國甘肅發生規模5.6地震",
+          "summary": "德國地球科學研究中心（GFZ）表示，中國甘肅省今天發生規模5.6地震。  根據GFZ的數據，這起地震的震源深度為10公里。…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5671863",
+          "published": "Mon, 14 Dec 2026 06:34:21 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
