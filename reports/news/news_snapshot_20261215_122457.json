@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-15T12:24:56.154519",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+          "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 10:24:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 08:47:52 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+          "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+          "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 07:53:41 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "轉戰數位版「裝苑賞」！日本首本時尚雜誌《裝苑》明年7月停刊",
+          "summary": "日本學校法人文化學園旗下的文化出版局於今（15日）宣布，日本首本時尚專業雜誌《裝苑》將於2027年7月發售的9月號結束定期紙本刊行，未來將改以更新後的數位版「裝苑ONLINE」持...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673766",
+          "published": "Tue, 15 Dec 2026 19:30:02 +0800",
+          "keywords": []
+        },
+        {
+          "title": "川普狠會賺！G20峰會不供水 記者被迫買百元「川普水」",
+          "summary": "美國總統川普主持的G20領袖峰會，於14日在美國佛州邁阿密附近的多羅（Doral）高爾夫度假村登場，場邊花絮引發熱議，許多記者因為現場未提供免費飲用水，必須要花3美金（約99元新...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673650",
+          "published": "Tue, 15 Dec 2026 19:00:43 +0800",
+          "keywords": []
+        },
+        {
+          "title": "新聞360》鐵娘子霸氣KO習近平！學者曝日本「雁行效應」對中共說NO",
+          "summary": "訂閱【自由追新聞】 全新的視界！新聞話題不漏接，快訂閱YouTube 【自由追新聞】，記得開啟小鈴鐺哦！…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673737",
+          "published": "Tue, 15 Dec 2026 18:57:37 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
