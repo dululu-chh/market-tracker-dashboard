@@ -1,0 +1,148 @@
+{
+  "retrieved_at": "2026-12-16T06:17:39.839354",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 05:53:15 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+          "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 01:44:27 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 21:32:38 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "川習四會美方尚未說明 中國官媒單方面公布對台內容",
+          "summary": "美國總統川普於佛州當地時間15日晚間，宴請中國國家主席習近平並展開會晤，美方對於「川習四會」尚未發出官方說明，但中國官媒《新華社》已單方面先行刊載會議中的對台內容。  據《新...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674427",
+          "published": "Wed, 16 Dec 2026 13:59:16 +0800",
+          "keywords": []
+        },
+        {
+          "title": "扯！日男身上只有6元 住網咖狂吃28份餐飲後跑了",
+          "summary": "離譜！日本北海道札幌市1名無業且居無定所的47歲男子，13日至14日前往市內中央區某處網咖過夜，還狂吃28份餐飲，結果沒付錢就逃出店面，原來他身上只有32日圓（約新台幣6.5元）...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674376",
+          "published": "Wed, 16 Dec 2026 13:21:48 +0800",
+          "keywords": []
+        },
+        {
+          "title": "走私？警追回加州失竊卡車竟藏大秘寶 內有價值66億輝達晶片",
+          "summary": "美國警方表示，加州內陸帝國地區（Inland Empire）破獲一起價值高達2億美元的輝達（NVIDIA）晶片失竊案，2人遭到逮捕。  綜合外媒報導，方塔納市（Fontana...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674373",
+          "published": "Wed, 16 Dec 2026 13:05:26 +0800",
+          "keywords": [
+            "NVIDIA",
+            "晶片"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
