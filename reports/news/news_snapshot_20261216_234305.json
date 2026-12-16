@@ -1,0 +1,147 @@
+{
+  "retrieved_at": "2026-12-16T23:43:03.238558",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 20:46:34 GMT",
+          "keywords": []
+        },
+        {
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 14:22:58 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+          "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+          "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 21:50:42 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "川普批「受政治控制」後 挪威國會無異議拔除諾貝爾和平獎委員會主席",
+          "summary": "首次上稿 12-17 03:33更新時間 12-17 06:44 在備受美國總統川普覬覦的諾貝爾和平獎經歷數週風波後，挪威國會16日表決，正式撤換諾貝爾和平獎委員會主席弗里...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5675138",
+          "published": "Thu, 17 Dec 2026 06:44:54 +0800",
+          "keywords": []
+        },
+        {
+          "title": "美促成多羅宣言 AI監管仍陷分歧",
+          "summary": "〔國際新聞中心／綜合報導〕為期兩天的邁阿密廿國集團（G20）峰會十五日落幕。白宮發布新聞稿盛讚美國總統川普締造「歷史性的貿易與安全勝利」，促成各國支持以經濟成長為導向的「多羅宣言」（Doral Declaration）、宣布多項重大採購協議與俄烏假期停火，川普更宣稱「美國再次成為無可爭議的世界領袖，…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1782598",
+          "published": "Thu, 17 Dec 2026 05:30:00 +0800",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "俄烏打不停 川普讚普廷 怪澤倫斯基",
+          "summary": "澤倫斯基稱若俄停戰 願下台永不參選   〔編譯管淑平／綜合報導〕美國總統川普十五日表示，他認為俄羅斯總統普廷有意達成和平協議，但烏克蘭總統澤倫斯基不想。澤倫斯基則在路透專訪中表示，若俄羅斯同意停止戰爭，他願意卸下總統職務，但他不相信普廷有誠意想要結束戰爭。   川普稱相信普廷想達成和平協…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1782599",
+          "published": "Thu, 17 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
