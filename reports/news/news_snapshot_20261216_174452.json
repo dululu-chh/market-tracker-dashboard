@@ -1,0 +1,147 @@
+{
+  "retrieved_at": "2026-12-16T17:44:49.600675",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 10:02:36 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+          "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 16:54:50 GMT",
+          "keywords": []
+        },
+        {
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 14:22:58 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
+          "summary": "義大利16日宣布禁止13歲以下兒少使用社群媒體，成為全球最新一個採取類似保護措施的國家。當前各主要國家紛紛加強對兒少使用社群媒體設限，盼保護未成年人遠離社媒潛在危害。  紐約時報指出，義大利...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5675141",
+          "published": "Thu, 17 Dec 2026 01:36:03 +0800",
+          "keywords": []
+        },
+        {
+          "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
+          "summary": "路透社檢視過的一份訴狀顯示，美國4州已對美中兩國主要人工智慧（AI）公司提起訴訟，要求法院下令阻止它們開發及發布對兒童與公共安全構成不可接受風險的AI系統。  路透社報導，美國肯塔基州、新墨...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5675137",
+          "published": "Thu, 17 Dec 2026 01:12:03 +0800",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "川普稱澤倫斯基不想終戰 馬克宏挺烏拒投降式和平",
+          "summary": "法國總統馬克宏16日反駁美國總統川普所指，烏克蘭無意透過談判結束戰爭的說法。馬克宏說，這種說法「不正確且不恰當」，希望和平的是烏克蘭，但是和平不能等同於投降。  美聯社16...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5675126",
+          "published": "Thu, 17 Dec 2026 00:17:59 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
