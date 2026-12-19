@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-19T19:29:17.029996",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+          "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 19:12:38 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+          "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 15:59:59 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "塞爾維亞炸藥工廠大爆炸　紐時：美情報指俄軍情局主使",
+          "summary": "美國官員及一名知悉調查內情的盟國情報官員透露，美國情報體系評估認為，俄羅斯軍事情報局（G.R.U.）是塞爾維亞一座炸藥工廠發生劇烈爆炸的幕後主使者。  發生爆炸的「第一火花」（Prva Is...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5678194",
+          "published": "Sun, 20 Dec 2026 03:21:04 +0800",
+          "keywords": []
+        },
+        {
+          "title": "黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱",
+          "summary": "羅馬尼亞總統達恩今天表示，3艘商船昨天在黑海羅馬尼亞領海內或附近遭無人機攻擊，俄羅斯「無疑」是幕後黑手。歐洲聯盟理事會主席柯斯塔對俄國此舉嚴厲譴責。  路透社報導，其中兩艘船在羅馬尼亞領海內...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5678192",
+          "published": "Sun, 20 Dec 2026 02:12:04 +0800",
+          "keywords": []
+        },
+        {
+          "title": "9度逃過處決被稱「貓男」 美前死刑犯重獲自由籲廢死",
+          "summary": "曾9度被排定處決、吃過3次「最後一餐」的美國男子葛洛西普（Richard Glossip），終於不必再擔心死刑降臨。他的死刑判決去年獲得美國最高法院推翻，17日因同案中的事後從...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5678180",
+          "published": "Sun, 20 Dec 2026 00:18:18 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
