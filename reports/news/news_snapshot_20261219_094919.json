@@ -1,0 +1,147 @@
+{
+  "retrieved_at": "2026-12-19T09:49:18.023315",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+          "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 18 Dec 2026 23:54:54 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 08:04:25 GMT",
+          "keywords": []
+        },
+        {
+          "title": "US says thousands of Somali refugees could be deported",
+          "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 19 Dec 2026 07:27:23 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "沙丘3中國首映取消  中共官媒證實：涉達賴喇嘛越過紅線",
+          "summary": "科幻史詩電影「沙丘：第三部」因服裝參考達賴喇嘛在中國引發爭議持續延燒，今天官方微博宣布取消下週的首映禮及相關觀影活動，未公布原因。對此，中共官媒環球時報今天發文提到達賴喇嘛，還引述學者稱，任...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5677986",
+          "published": "Sat, 19 Dec 2026 17:25:55 +0800",
+          "keywords": []
+        },
+        {
+          "title": "梁傑財今舉行告別式上百人到場悼念 11歲兒捧牌位送父親最後一程",
+          "summary": "日前在地鐵站月台遭殘忍毆打致死的華裔42歲廚師梁傑財（Jacky Jie Cai Liang）於當地時間週五舉辦告別式，親友追憶他是為追求美國夢勤奮打拚、顧家的男人，其堂弟也宣布...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5677955",
+          "published": "Sat, 19 Dec 2026 17:15:52 +0800",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "川普預告明年安排會晤金正恩 盼南北韓展開對話",
+          "summary": "美國總統川普18日表示，預計將在明年安排與北韓領導人金正恩舉行會晤，並強調兩人關係良好。川普在與南韓總統李在明會談前，也表態希望南北韓能夠展開對話，北韓駐聯合國代表團則尚未對此作...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5677939",
+          "published": "Sat, 19 Dec 2026 17:07:39 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
