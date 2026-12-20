@@ -1,0 +1,146 @@
+{
+  "retrieved_at": "2026-12-20T18:13:16.792607",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 17:57:08 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 15:50:30 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+          "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 20 Dec 2026 11:14:22 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "美參院通過晶片出口管制法案　眾院料於21日表決",
+          "summary": "在輝達（Nvidia）醜聞發生後，美國參議員今天通過3項旨在加強晶片出口管制的法案，此舉恐遭中國報復，讓美中之間的貿易緊張關係再次升溫。  法新社報導，這項立法也引發華府盟友的疑慮，因為部分...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5678846",
+          "published": "Mon, 21 Dec 2026 01:36:03 +0800",
+          "keywords": [
+            "NVIDIA",
+            "晶片"
+          ]
+        },
+        {
+          "title": "烏駐美大使成燙手山芋？澤倫斯基頻遭打槍 這人選曾被川普盛讚",
+          "summary": "出任駐美國大使向來被視為外交界最具份量的「肥缺」之一，但烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）近來陷入窘境，難以說服任何一名主要人選接下這項重任。金融時...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5678841",
+          "published": "Mon, 21 Dec 2026 01:01:31 +0800",
+          "keywords": []
+        },
+        {
+          "title": "南韓外籍購屋近6成是中國人！富川成最大聚落 首都圈推外國人購屋許可制",
+          "summary": "南韓京畿道富川站南側街區遍布中國商家，川菜館、東北菜餐廳與街頭小吃林立，卡拉OK、撞球館與麻將館比鄰而設，移民簽證代辦、房仲與主打中文服務的店家也隨處可見。這座位於首爾市中心...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5678831",
+          "published": "Mon, 21 Dec 2026 00:36:36 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
