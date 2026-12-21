@@ -1,0 +1,144 @@
+{
+  "retrieved_at": "2026-12-21T18:32:30.811687",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 15:54:41 GMT",
+          "keywords": [
+            "AI",
+            "NVIDIA"
+          ]
+        },
+        {
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+          "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 13:26:08 GMT",
+          "keywords": []
+        },
+        {
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+          "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 13:08:30 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
+          "summary": "歐盟與英國今天同意延後課徵雙方的電動車關稅，最長可達3年。歐洲汽車製造商樂見此事，並認為對於汽車業目前的困境至關重要。這項協議已經延長了第二次。  法新社報導，歐盟與英國今天宣布談妥此事。這...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5679846",
+          "published": "Tue, 22 Dec 2026 02:00:04 +0800",
+          "keywords": []
+        },
+        {
+          "title": "鼓勵重返傳統家庭！川普政府擬補助全職父母 在家帶小孩也能領托育津貼",
+          "summary": "過去30多年來，美國聯邦政府持續補助弱勢家長支付托育費用，使其得以安心工作或就學，在托育成本不斷攀升的今日更顯關鍵。然而，川普政府如今打算開放由夫妻一方擔任全職家長的已婚家庭...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5679840",
+          "published": "Tue, 22 Dec 2026 00:34:01 +0800",
+          "keywords": []
+        },
+        {
+          "title": "法國「畢立可案」翻版！英國渣男下藥迷姦妻14年 邀陌生人施暴致孕流產 遭判無期徒刑",
+          "summary": "一名承認對妻子下藥性侵、並在家中透過網路招攬其他男子對她施暴長達十餘年的英國男子，21日遭判處無期徒刑。這起震驚全英的案件，被各界廣泛拿來與法國的吉賽爾・畢立可（Gisele...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5679836",
+          "published": "Tue, 22 Dec 2026 00:18:07 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
