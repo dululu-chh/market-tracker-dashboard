@@ -1,0 +1,148 @@
+{
+  "retrieved_at": "2026-12-22T08:20:58.248858",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 06:54:51 GMT",
+          "keywords": [
+            "AI",
+            "NVIDIA"
+          ]
+        },
+        {
+          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+          "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+          "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 06:00:17 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+          "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 21 Dec 2026 18:35:49 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "《沙丘3》踩政治紅線！中國外交部發言人「這段話」竟從官網消失",
+          "summary": "科幻史詩電影「沙丘：第三部」因服裝參考達賴喇嘛在中國引發爭議持續延燒，更宣布取消下週的首映禮及相關觀影活動。知名X帳號「李老師不是你老師」今日更貼出現場影片揭露，中國外交部發言人...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5680468",
+          "published": "Tue, 22 Dec 2026 16:09:45 +0800",
+          "keywords": []
+        },
+        {
+          "title": "中國成都疏浚讓唐代銅錢重見天日！民眾瘋挖寶官方促上繳",
+          "summary": "中國四川省成都市近來對錦江展開疏浚工程，導致部分河段水位下降、河灘裸露，有民眾在成都二江寺拱橋下撈魚時發現刻有「開元通寶」的古幣，引發大量人潮前來挖寶，官方對此證實為唐代銅錢，並...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5680444",
+          "published": "Tue, 22 Dec 2026 15:58:46 +0800",
+          "keywords": []
+        },
+        {
+          "title": "曾力推與台灣斷交！貝里斯前外長遭美國撤簽 魯比歐重手清剿9親中派",
+          "summary": "川普政府對拉美親中勢力下重手！美國國務卿魯比歐（Marco Rubio）21日宣布，撤銷來自貝里斯、巴拿馬、牙買加及千里達及托巴哥共9名政治人物與商界人士的美國簽證，指控他們淪...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5680489",
+          "published": "Tue, 22 Dec 2026 15:47:52 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
