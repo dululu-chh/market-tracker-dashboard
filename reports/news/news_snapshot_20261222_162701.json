@@ -1,0 +1,146 @@
+{
+  "retrieved_at": "2026-12-22T16:27:00.744286",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+          "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 15:18:27 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+          "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 16:22:21 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 12:57:35 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "以色列新總理訪美　尋求與川普交好並挽回支持度",
+          "summary": "以色列新任總理艾森科特今天展開短暫訪美行程，希望挽回日益下滑的支持度，並與美國總統川普建立友誼。川普與備受爭議的以色列前總理尼坦雅胡關係密切。  法新社報導，艾森科特（Gadi Eisenk...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5680923",
+          "published": "Tue, 22 Dec 2026 23:54:03 +0800",
+          "keywords": []
+        },
+        {
+          "title": "土地犛牛被收回、禁包車朝聖！研究揭中國在西藏逼迫農牧民轉業 恐涉強迫勞動",
+          "summary": "最新研究依據政府文件與官方媒體報導指出，中國政府以扶貧為名，透過強制就業與懲罰手段，將西藏農牧民轉移至受薪工作。華府非營利組織「共產主義受害者紀念基金會」中國研究主任鄭國恩（...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5680920",
+          "published": "Tue, 22 Dec 2026 23:46:04 +0800",
+          "keywords": []
+        },
+        {
+          "title": "美鎖死高階AI晶片、雲端算力  北京備妥稀土、AI元件斷鏈反擊",
+          "summary": "美國國會通過法案，全面緊縮對中國先進人工智慧（AI）晶片、海外算力及製造設備的管制。北京已揚言報復，並握有稀土、AI關鍵元件與反制裁法等籌碼。值此美中尋求延長脆弱貿易休戰之際...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5680914",
+          "published": "Tue, 22 Dec 2026 23:23:39 +0800",
+          "keywords": [
+            "AI",
+            "晶片"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
