@@ -1,0 +1,143 @@
+{
+  "retrieved_at": "2026-12-22T21:47:56.565648",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 21:08:21 GMT",
+          "keywords": []
+        },
+        {
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+          "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 20:13:34 GMT",
+          "keywords": []
+        },
+        {
+          "title": "What we know about Ukraine's new ballistic missile",
+          "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "美參院委員會1月傳喚防長赫格塞斯　就伊朗戰爭議題作證",
+          "summary": "即將出任美國聯邦參議院軍事委員會主席的民主黨籍參議員利德（Jack Reed）今天宣布，委員會已傳喚美國國防部長赫格塞斯出席1月12日舉行的聽證會，就伊朗戰爭議題作證。  法新社報導，參院軍...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5680949",
+          "published": "Wed, 23 Dec 2026 05:30:04 +0800",
+          "keywords": []
+        },
+        {
+          "title": "外國人取得日本安保土地 中國連3冠",
+          "summary": "〔駐日特派員林翠儀／東京廿二日報導〕日本內閣府廿二日公布二〇二五年度安全保障重要設施周邊及國境離島的土地與建物取得狀況調查，外國人及外國法人取得件數為三六四九件，占整體交易的三％，與前一年度大致持平。其中，中國（含香港）以一六八八件連續三年居首，占外國取得件數約四十六％，台灣以四五二件排名第二。 …",
+          "link": "https://news.ltn.com.tw/news/world/paper/1783318",
+          "published": "Wed, 23 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        },
+        {
+          "title": "中國擴大南極研究據點 大國角力加劇",
+          "summary": "〔編譯林家宇／綜合報導〕美國、中國和俄羅斯等大國近年積極搶占全球關鍵區域的主導權，除了備受關注的北極，過去數十年遠離世俗紛擾的南極地區，如今也因中國擴展科學研究據點，引發外界對南極可能成為大國角力熱點的擔憂。 華爾街日報報導，美國正設法追趕中俄在北極的足跡，其長年在南極的主導地位也逐漸受到挑戰。過…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1783321",
+          "published": "Wed, 23 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
