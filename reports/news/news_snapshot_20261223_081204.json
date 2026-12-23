@@ -1,0 +1,143 @@
+{
+  "retrieved_at": "2026-12-23T08:12:02.847112",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 01:08:35 GMT",
+          "keywords": []
+        },
+        {
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 06:15:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 07:21:26 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "河內低排放區減排有成　元旦擴大範圍平台燃油機車禁入",
+          "summary": "為改善空污與壅塞，河內市「低排放區」首階段減排有成，市府拍板明年元旦起擴大管制，禁止外送與叫車燃油機車進入核心街區。面對新制，有市民逐漸適應綠色出行，但也有外送員坦言，為保生計正考慮趁補助趕...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5681659",
+          "published": "Wed, 23 Dec 2026 16:00:04 +0800",
+          "keywords": []
+        },
+        {
+          "title": "網稱習近平不喝茅台是扯淡！ 疑王毅勸酒鬧出外交人命",
+          "summary": "社群平台X知名爆料帳號「李老師不是你老師」今（23日）發布一則來自中國河北張家口網友的投稿，針對先前中央黨校副校長稱中國國家主席習近平宴會上不喝茅台的說法，網友直言「都是扯淡」，...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5681517",
+          "published": "Wed, 23 Dec 2026 15:50:55 +0800",
+          "keywords": []
+        },
+        {
+          "title": "與那國島鄰近台灣戰略地位重要　日本加強防衛部署增",
+          "summary": "隨著日本政府加強防禦，因應來自中國的潛在威脅，鄰近台灣的日本與那國島近年軍事部署迅速擴大，這座人口約1600人的偏遠島嶼戰略地位重要。  法新社報導，日本首相高市早苗領導的政府上週推動全面檢...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5681640",
+          "published": "Wed, 23 Dec 2026 15:45:04 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
