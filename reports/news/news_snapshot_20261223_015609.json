@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-23T01:56:07.017153",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 01:08:35 GMT",
+          "keywords": []
+        },
+        {
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+          "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 20:13:34 GMT",
+          "keywords": []
+        },
+        {
+          "title": "What we know about Ukraine's new ballistic missile",
+          "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "日本京成電鐵列車出軌釀5人受傷 東京市區各電鐵大規模延誤",
+          "summary": "日本連接東京市區與千葉縣的「京成電鐵」今早發生出軌事件，造成5人受傷，京成電鐵押上線目前全線停駛中。  綜合日媒報導，京成電鐵表示，當地時間今天上午8點40分左右，在押上線押...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5681043",
+          "published": "Wed, 23 Dec 2026 09:50:19 +0800",
+          "keywords": []
+        },
+        {
+          "title": "紐時：伊朗無人機驚見輝達晶片　美出口管制受考驗",
+          "summary": "美國情報機構在中東攔截的伊朗製無人機內發現輝達晶片，國防官員指出，這些晶片是透過東南亞和中國中間商走私至伊朗，並用於攻擊美軍據點，凸顯晶片走私問題日益嚴峻。  「紐約時報」報導，美國早在19...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5681082",
+          "published": "Wed, 23 Dec 2026 09:45:06 +0800",
+          "keywords": [
+            "晶片"
+          ]
+        },
+        {
+          "title": "分析：高失業率導致中國青年日益崇拜毛澤東",
+          "summary": "據分析，中國青年的高失業率，使他們覺得「被改革開放拋在了後面」，轉而日益崇拜已故中共領導人毛澤東，尤其是毛澤東提出的階級和矛盾論，以及關於資本主義弊病的言辭。  明報今天報導，12月26日是...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5681070",
+          "published": "Wed, 23 Dec 2026 09:36:03 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
