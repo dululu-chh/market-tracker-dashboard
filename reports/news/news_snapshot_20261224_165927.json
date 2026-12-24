@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-24T16:59:25.501479",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 13:27:00 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 12:52:12 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+          "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 15:31:12 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "北韓今年射彈量暴增   英國智庫：著重協同攻擊能力",
+          "summary": "北韓領導人金正恩積極擴充軍備，根據開放來源資料，北韓今年試射飛彈數量已是去年的6倍多。專家指出，除了試射數量大增，北韓也汲取近年中東和歐洲衝突的經驗，開始測試不同武器協同攻擊的...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5683239",
+          "published": "Thu, 24 Dec 2026 23:27:13 +0800",
+          "keywords": []
+        },
+        {
+          "title": "吐槽中俄聯手竊密 英議員酸阿共：除了翻我垃圾桶沒正事可幹？",
+          "summary": "英國保守黨資深國會議員、前英國保守黨政府安全事務國務大臣圖根哈特（Tom Tugendhat）23日投書英國媒體，指控北京當局為了對付在英國的批中人士，竟與俄羅斯情報人員聯手情...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5683222",
+          "published": "Thu, 24 Dec 2026 23:25:57 +0800",
+          "keywords": []
+        },
+        {
+          "title": "紐約15歲少年玩「地鐵衝浪」 頭撞橫梁墜軌亡",
+          "summary": "美國紐約市又有青少年跟風玩「地鐵衝浪」（subway surfing）喪命，日前一名年僅15歲的少年，在夜間爬上地鐵列車車頂「衝浪」，途中不幸撞上金屬橫梁，摔落軌道後當場死亡。 ...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5683195",
+          "published": "Thu, 24 Dec 2026 23:21:09 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
