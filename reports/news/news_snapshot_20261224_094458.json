@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-24T09:44:57.235650",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+          "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+          "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 08:44:03 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "US and China agree to extend trade truce by six months",
+          "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 04:50:47 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 23 Dec 2026 23:54:02 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "陸委會：一國兩制是無法兌現的承諾",
+          "summary": "中國大陸海協會副會長孫亞夫以個人身分接受南華早報專訪時表示，兩岸統一後應取締主張台灣獨立的政黨。陸委會副主委兼發言人梁文傑今天表示，這些說法都再次印證，「一國兩制」是無法兌現的承諾。  梁文...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5682952",
+          "published": "Thu, 24 Dec 2026 17:36:03 +0800",
+          "keywords": []
+        },
+        {
+          "title": "黎巴嫩真主黨抗議政府限制武裝活動！耶誕節暫停2天 過後再上街",
+          "summary": "黎巴嫩真主黨24日說，24日、25日暫停反政府抗議活動，以避免影響耶誕節。但耶誕節過後恢復抗議。  根據《路透》報導，真主黨近期持續發起抗議，施壓黎巴嫩政府撤回相關決策，包...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5682864",
+          "published": "Thu, 24 Dec 2026 17:14:52 +0800",
+          "keywords": []
+        },
+        {
+          "title": "傳黎智英因病住院  陸委會：港府應盡快對外說明",
+          "summary": "被重判20年徒刑的香港壹傳媒創辦人黎智英傳因健康問題住院就醫。陸委會副主委兼發言人梁文傑今天表示，希望港府應適時對外說明黎智英的情況，回應外界關切，同時呼籲港府停止政治迫害，盡快釋放黎智英。...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5682897",
+          "published": "Thu, 24 Dec 2026 17:03:04 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
