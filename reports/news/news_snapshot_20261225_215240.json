@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-25T21:52:38.709857",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+          "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 21:14:34 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "China warns of global economic chaos over US chip law",
+          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 14:01:20 GMT",
+          "keywords": []
+        },
+        {
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 21:15:05 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "中英對照讀新聞》Chinese idiom ’people mountain people sea’ enters Oxford dictionary 牛津英語詞典收錄中文成語「人山人海」",
+          "summary": "◎ 國際新聞中心 Communist Party newspaper Guangming Daily reported that the English phrase, a word-for-word rendering of the Chinese expression ren shan ren…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1783687",
+          "published": "Sat, 26 Dec 2026 05:30:00 +0800",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "白宮示好 與民主黨設祕密溝通管道",
+          "summary": "〔編譯張沛元／綜合報導〕華盛頓郵報廿四日引述知情人士報導，美國白宮幕僚長米勒已授權多名白宮官員，與即將掌控國會參眾兩院的民主黨人人秘密溝通，以探索是否有可能在若干議題上達成協議。目前並不清楚國會民主黨人會如何回應來自白宮的示好，而國會共和黨人可能會反對與民主黨妥協。 參與接觸的官員包括白宮立法事務…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1783662",
+          "published": "Sat, 26 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        },
+        {
+          "title": "謠言終結站》新疆MERS疫情延燒? 舊隔離影片剪接",
+          "summary": "網傳消息：中國新疆近期通報3例中東呼吸症候群冠狀病毒（MERS-CoV）確診病例，其中1人死亡。社群媒體23日起流傳一段15秒影片，顯示大批身穿防護衣的人員聚集在住宅區，宣稱中國西北地區已大規模爆發MERS疫情，但官方隱瞞病毒擴散情況。  查證結果：不實。法新社查證指出，網傳影片拍攝於2022年…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1783663",
+          "published": "Sat, 26 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
