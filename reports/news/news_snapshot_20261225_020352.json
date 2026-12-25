@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-25T02:03:51.586410",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 17:14:35 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 20:56:02 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 01:21:15 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "港媒：社群媒體誤傳上海市委前書記陳良宇逝世",
+          "summary": "香港明報今天報導，大陸社群媒體近日流傳中共上海市委前書記陳良宇「逝世」，但消息實為「誤傳」，去世的是陳良宇弟弟陳良亞。此外，陳良宇在服刑18年後已出獄並回到上海。  據報導，在中共中央政治局...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5683363",
+          "published": "Fri, 25 Dec 2026 09:45:06 +0800",
+          "keywords": []
+        },
+        {
+          "title": "馬克宏致電伊朗總統 籲德黑蘭停止敵對行動",
+          "summary": "法國總統馬克宏24日稱，他已致電伊朗總統裴澤斯基安（Masoud Pezeshkian），要求伊朗停止對法國採取敵對行動。關於伊朗具體敵對行動為何，馬克宏並未詳細說明。  ...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5683320",
+          "published": "Fri, 25 Dec 2026 09:37:17 +0800",
+          "keywords": []
+        },
+        {
+          "title": "中國再傳致命MERS病例　世衛鎖定新疆駱駝展開調查",
+          "summary": "世界衛生組織（WHO）今天指出，中國已分享針對3起人類感染中東呼吸症候群冠狀病毒（MERS）病例的實驗室檢測結果。這是中國自2015年以來首次通報MERS病例。  法新社報導，這3起病例確認...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5683346",
+          "published": "Fri, 25 Dec 2026 09:27:03 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
