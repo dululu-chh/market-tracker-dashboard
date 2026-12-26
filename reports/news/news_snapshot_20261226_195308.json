@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-26T19:53:07.338655",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+          "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+          "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 19:03:59 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "南蘇丹軍用直升機墜毀　機上15人全數罹難",
+          "summary": "3名南蘇丹官員今天表示，一架載運受傷士兵的軍用直升機因技術故障緊急迫降，重新起飛後在半空中爆炸墜毀，機上15人全數罹難。  法新社報導，這些官員指出，這起昨天發生在瓦拉普州（Warrap）的...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5684741",
+          "published": "Sun, 27 Dec 2026 03:45:07 +0800",
+          "keywords": []
+        },
+        {
+          "title": "真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
+          "summary": "黎巴嫩軍事與政治組織真主黨（Hezbollah）今天在首都貝魯特機場外發起靜坐抗議，還在道路上堆起沙堤，阻礙旅客進出長達數小時。  路透社報導，伊朗支持的真主黨已持續抗議數週，試圖迫使黎巴嫩...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5684738",
+          "published": "Sun, 27 Dec 2026 03:00:07 +0800",
+          "keywords": []
+        },
+        {
+          "title": "基輔數千棟公寓斷暖　澤倫斯基示警俄軍跨年前恐大規模攻擊",
+          "summary": "烏克蘭總統澤倫斯基今天指出，耶誕節停火結束後，俄羅斯「幾乎立刻」以飛彈與無人機猛轟烏克蘭，導致基輔數以千計民眾在低溫中無暖氣可用；他並警告俄方可能在跨年前發動「大規模」攻擊。  法新社報導，...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5684736",
+          "published": "Sun, 27 Dec 2026 02:36:03 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
