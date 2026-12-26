@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-26T15:28:54.275650",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 13:50:26 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 15:19:58 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "為吃免錢牢飯！英40歲男子縱火入獄  僅7個月竟離奇身亡",
+          "summary": "英國威爾斯斯萬西（Swansea）一名40歲男子為了坐牢，認為可以享受免費的三餐及健身設施，竟在自己入住的旅館內縱火，最終如願被判刑入獄，沒想到他服刑僅7個月，在41歲生日的前3...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5684677",
+          "published": "Sat, 26 Dec 2026 22:25:42 +0800",
+          "keywords": []
+        },
+        {
+          "title": "日本最強寒流擾亂歲末交通　逾200航班取消、北海道鐵路大亂",
+          "summary": "日本受到入冬以來最強冷空氣南下影響，今天從北海道至中國地方的日本海側降下大雪，重創歲末返鄉及旅遊交通，全日本國內線有204架次航班取消，北海道鐵路大範圍停駛。氣象廳預估，截至明天傍晚的24小...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5684687",
+          "published": "Sat, 26 Dec 2026 22:12:03 +0800",
+          "keywords": []
+        },
+        {
+          "title": "出手整頓親伊朗民兵！真主黨旅嗆伊拉克「踩紅線」 警告遠離美使館",
+          "summary": "伊拉克被視為立場向美國靠攏的政府，26日對境內勢力龐大的親伊朗什葉派武裝團體「真主黨旅」（Kataeb Hezbollah）展開逮捕行動。真主黨旅指逮捕行動已跨越「紅線」，警告...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5684683",
+          "published": "Sat, 26 Dec 2026 22:07:50 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
