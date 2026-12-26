@@ -1,0 +1,141 @@
+{
+  "retrieved_at": "2026-12-26T01:59:37.255350",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 01:15:47 GMT",
+          "keywords": []
+        },
+        {
+          "title": "China warns of global economic chaos over US chip law",
+          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 14:01:20 GMT",
+          "keywords": []
+        },
+        {
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 25 Dec 2026 21:15:05 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+          "summary": "芬蘭今天表示，兩天前在領空內擊落的飛行物極可能是俄羅斯Kh-101巡弋飛彈，內含炸藥，稍後表示今天疑似又有俄羅斯軍機侵犯領空。  綜合法新社和路透社報導，芬蘭總統史塔布（Alexander ...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5684191",
+          "published": "Sat, 26 Dec 2026 09:36:03 +0800",
+          "keywords": []
+        },
+        {
+          "title": "南非足球賽驚傳遭雷擊 釀6死11傷慘劇",
+          "summary": "南非林波波省拉法赫勒洛（Raphahlelo）地區體育場，23日舉行塞科戈塞塞足球盃（Sekgosese Football Cup）賽事時遭遇雷擊，導致包括球員在內的6人死亡，另...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5684164",
+          "published": "Sat, 26 Dec 2026 09:26:43 +0800",
+          "keywords": []
+        },
+        {
+          "title": "美國軍事干預疑慮升高　千里達及托巴哥撤駐古巴外交人員",
+          "summary": "千里達及托巴哥政府表示，隨著外界對美國可能對古巴採取軍事干預的憂慮升高，政府將撤回駐哈瓦那的外交人員。  美聯社報導，根據昨天晚間發布的公告，兩國外交關係降級的措施立即生效。千里達及托巴哥總...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5684180",
+          "published": "Sat, 26 Dec 2026 09:21:04 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
