@@ -1,0 +1,147 @@
+{
+  "retrieved_at": "2026-12-28T01:54:33.576373",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 17:51:10 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 21:08:48 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 08:33:11 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "化學教授變身塞爾維亞總統　賽契奇矢言改變國家價值觀",
+          "summary": "溫文儒雅的化學教授賽契奇（Radomir Saicic）代表塞爾維亞聲勢日益壯大、由學生主導的運動參選，今天當選塞爾維亞總統，他承諾要「改變國家的價值觀」。  法新社報導，現年65歲的賽契奇...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5685471",
+          "published": "Mon, 28 Dec 2026 09:30:04 +0800",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "美國反對中國在台灣以東海域「執法」　批北京刻意脅迫",
+          "summary": "中國對台灰色地帶侵擾不斷，日前進行「台灣島以東海域海上交通專項執法」，對航經的商貨輪廣播呼叫。美國國務院今天回覆中央社記者表示，反對中國在台灣以東海域所謂的「海上執法行動」，並批評，北京的行...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5685470",
+          "published": "Mon, 28 Dec 2026 09:27:04 +0800",
+          "keywords": []
+        },
+        {
+          "title": "中國上海「國家會展中心」 驚傳16歲少女持刀傷人",
+          "summary": "中國上海市青浦區徐涇鎮「國家會展中心」，27日舉辦「2026上海動漫文化博覽會」，孰料卻傳出16歲少女持刀砍傷《貓之茗》漫畫作者猴淳良（另名淳良猴子），引發各界關注。  中國...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5685437",
+          "published": "Mon, 28 Dec 2026 09:25:56 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
