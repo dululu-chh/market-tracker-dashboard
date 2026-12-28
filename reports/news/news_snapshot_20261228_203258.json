@@ -1,0 +1,148 @@
+{
+  "retrieved_at": "2026-12-28T20:32:57.246803",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 10:58:53 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 08:29:23 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 03:37:58 GMT",
+          "keywords": [
+            "AI",
+            "NVIDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "古巴總統首度在空襲後於電視露面　稱無意攻擊美國",
+          "summary": "美國政府主張，稍早空襲哈瓦那是因為古巴對美國構成「威脅」。古巴總統狄亞士－卡奈今天就此反駁稱，古巴「絕對不會攻擊美國」。他也批評美國政府試圖「消滅」古巴。  法新社報導，狄亞士－卡奈（Dia...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5686376",
+          "published": "Tue, 29 Dec 2026 04:12:04 +0800",
+          "keywords": []
+        },
+        {
+          "title": "川普：攻擊哈瓦那前告知古巴當局　行動無涉地面部隊",
+          "summary": "美國總統川普在古巴軍事行動記者會前，接受華爾街日報和紐約時報電話訪問指出，攻擊前已告知古巴領導層，行動不涉及地面部隊，但未具體評論古巴政權未來發展與可能變化。  美國總統川普（Donald ...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5686371",
+          "published": "Tue, 29 Dec 2026 02:27:03 +0800",
+          "keywords": []
+        },
+        {
+          "title": "川普稱空襲哈瓦那為首階段　未設古巴政權更迭期限",
+          "summary": "美國總統川普在美軍今晨攻擊古巴首都哈瓦那的軍事設施後表示，空襲是迫使古巴改變的「第一階段」，然而他並未進一步說明下一階段。他也表示，目前未就古巴政權必須更迭一事設期限。  華爾街日報（WSJ...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5686365",
+          "published": "Tue, 29 Dec 2026 01:27:04 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
