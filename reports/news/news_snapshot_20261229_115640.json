@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-29T11:56:38.668056",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+          "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 01:41:10 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 00:02:30 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 20:03:17 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "打破近200年慣例！教宗良十四世迎「小白獅」入住梵蒂岡住所",
+          "summary": "羅馬天主教教宗良十四世（Pope Leo XIV）位於梵蒂岡的住所，迎來一名毛茸茸的新家人。外媒指出，良十四世近期收到一位匿名人士，贈送一隻年幼的白色鬆獅犬，這隻幼犬後來被取名為...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5687084",
+          "published": "Tue, 29 Dec 2026 19:22:54 +0800",
+          "keywords": []
+        },
+        {
+          "title": "怕步馬杜羅後塵 古巴前總統勞爾卡斯楚交代家人「美軍入侵就殺了我」",
+          "summary": "英國媒體引述接近古巴外交部的消息人士說法指出，為了避免像委內瑞拉前領導人馬杜羅（Nicolás Maduro）一樣被活捉，古巴前總統勞爾．卡斯楚（Raúl Castro）傳出已交...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5687211",
+          "published": "Tue, 29 Dec 2026 19:18:37 +0800",
+          "keywords": []
+        },
+        {
+          "title": "才剛炸完古巴.......川普鬆口評估下次打「這1國要地」！",
+          "summary": "美國總統川普下令美軍於台灣時間28日空襲古巴哈瓦那港（Havana）軍事設施，引發國際熱議。軍事行動宣告成功後，川普在佛州海湖莊園召開記者會，透露美方正評估對伊朗的鎬山（Pick...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5687125",
+          "published": "Tue, 29 Dec 2026 19:17:44 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
