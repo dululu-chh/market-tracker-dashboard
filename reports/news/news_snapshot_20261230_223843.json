@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-30T22:38:40.836675",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 21:03:27 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+          "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 16:12:12 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+          "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+          "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 30 Dec 2026 18:49:24 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
+          "summary": "民調機構易普索（Ipsos）報告指出，受內亂、政治不確定性以及毀滅性的熱浪與野火影響，高達95%法國受訪者認為2026年是糟糕的一年，使得法國成為2026年全球最悲觀的國家。  英國「每日電...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5688531",
+          "published": "Thu, 31 Dec 2026 06:30:04 +0800",
+          "keywords": []
+        },
+        {
+          "title": "紐時：美人計疑雲　北京利用律師接近美外交官",
+          "summary": "「紐約時報」今天報導，一名獲中國情報機構授意的中國籍劉姓律師，在2024年與一名美國駐北京外交官有情愛關係。美國聯邦機構通知律師事務所後，劉女被解雇，事務所關閉北京辦事處，「美人計」再度成為...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5688523",
+          "published": "Thu, 31 Dec 2026 05:45:10 +0800",
+          "keywords": []
+        },
+        {
+          "title": "川普稱美古談判順利 古巴否認對話",
+          "summary": "〔國際新聞中心／綜合報導〕美國對古巴發動軍事攻擊後，美國總統川普廿九日警告，華府對「古巴獨裁政權的耐心並非無限」，並稱國務卿魯比歐正頻繁與古巴接觸，已奉命向古巴傳達美方條件。不過，古巴方面否認雙方曾進行談判。  美國財經媒體CNBC卅日報導，川普廿九日在佛羅里達州海湖莊園出席「美洲之盾」（Shi…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1784313",
+          "published": "Thu, 31 Dec 2026 05:30:00 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
