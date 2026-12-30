@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2026-12-30T01:06:20.608310",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 20:40:58 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+          "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 21:34:32 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+          "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 01:41:10 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "兩架F-16土桑機場滑行相撞　美FAA調查",
+          "summary": "美國聯邦航空總署（FAA）發言人表示，亞利桑那州土桑國際機場（Tucson International Airport）當地時間今天中午12時55分左右發生兩架F-16戰機滑行相撞事件。  ...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5687476",
+          "published": "Wed, 30 Dec 2026 08:36:04 +0800",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "川普打古巴惹盟友反彈！安理會交鋒 英法罕見拒挺美國",
+          "summary": "同為聯合國安全理事會常任理事國的英國及法國，29日罕見與北約（NATO）盟友美國立場分歧，在美國空襲古巴後召開的安理會緊急會議上，拒絕支持華府的軍事行動，凸顯跨大西洋盟邦之間的緊...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5687456",
+          "published": "Wed, 30 Dec 2026 08:29:59 +0800",
+          "keywords": []
+        },
+        {
+          "title": "美亞利桑那2架F-16停機坪相撞起火　飛行員隸屬單位待查",
+          "summary": "美國亞利桑那州土桑國際機場當地時間29日下午發生軍機事故，2架F-16戰機在停機坪相撞後起火。現場影片拍到大量黑煙竄升空中，目前尚未公布涉及這起事件的飛行員隸屬哪些單位。  綜合美聯社與加州...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5687465",
+          "published": "Wed, 30 Dec 2026 08:21:03 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
