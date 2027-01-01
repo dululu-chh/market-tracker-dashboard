@@ -1,0 +1,143 @@
+{
+  "retrieved_at": "2027-01-01T23:07:59.478229",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 17:37:50 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+          "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "「普廷打不贏」俄去年戰場0推進",
+          "summary": "〔編譯管淑平／綜合報導〕烏克蘭和俄羅斯一日大致遵守兩國同意的新年停火，不過雙方仍互控對方有違反停火協議的零星攻擊。根據美國軍事智庫「戰爭研究所」（ISW）數據，俄軍去年在烏國戰場推進幅度創開戰以來新低，一整年下來兩軍戰線整體而言幾乎沒有變動。烏國總統澤倫斯基在跨年夜談話中表示，俄國總統普廷「無法在戰…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1784550",
+          "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+          "keywords": []
+        },
+        {
+          "title": "川普控伊行為不當 無立即攻擊計畫",
+          "summary": "〔編譯林家宇／綜合報導〕美國媒體揭露，美國總統川普正考慮對伊朗展開新一輪攻勢，引發外界對美伊衝突再起，進而造成全球動盪的擔憂。對此，川普指德黑蘭「行為不當」，但眼下對伊朗沒有即將發動的攻擊計畫。 川普去年十二月卅一日在佛羅里達州海湖莊園出席新年慶祝會時，被問及是否可能再對伊朗動武？他說，目前沒有迫…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1784553",
+          "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+          "keywords": []
+        },
+        {
+          "title": "否認色誘美外交官 中籍女律師稱真心交往",
+          "summary": "〔國際新聞中心／綜合報導〕去年十二月卅日被美國紐約時報指稱涉嫌替中國從事間諜活動、遭美國司法部調查的中國律師劉婷婷（譯音），在十二月卅一日公開否認指控，強調自己並非間諜，與美國官員交往也都出於真心，從未藉私人關係刺探情報。 紐時卅一日報導劉婷婷自清的消息，指她在領英發表聲明表示，自己真誠對待過去的…",
+          "link": "https://news.ltn.com.tw/news/world/paper/1784555",
+          "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
