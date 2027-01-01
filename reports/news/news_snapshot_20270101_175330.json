@@ -1,0 +1,145 @@
+{
+  "retrieved_at": "2027-01-01T17:53:29.119722",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 10:41:37 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 17:37:50 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 01 Jan 2027 16:22:45 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "以色列大過年照樣空襲加薩！至少19死 救護車司機一家七口罹難",
+          "summary": "全球迎接2027新年，以色列對加薩發動攻擊，至少19人喪生，其中包括一家七口。這是新總理艾森科特（Gadi Eisenkot）上任以來單日死亡人數最多的一次。  《CNN》報...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5690027",
+          "published": "Sat, 02 Jan 2027 00:46:10 +0800",
+          "keywords": []
+        },
+        {
+          "title": "比想像中脆弱？習近平若露衰退跡象 BBC：所建體制將迅速崩潰",
+          "summary": "中共二十一大今年下半年舉行，總書記習近平將尋求第四任期，《英國廣播公司》（BBC）世界事務編輯辛普森（John Simpson）去年12月27日發表評論指出，習近平預計仍不會安...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5690023",
+          "published": "Sat, 02 Jan 2027 00:00:41 +0800",
+          "keywords": []
+        },
+        {
+          "title": "比基尼辣妹超速上銬竟溜了！支開員警開走警車還是被逮   遭判刑8年",
+          "summary": "美國伊利諾州一名身穿比基尼的30歲女子波特（Brittany Potter）因超速駕駛被警方逮捕，她被上銬押進警車後，竟以有人受困車底為由支開員警，趁機掙脫手銬，直接開走警車逃離...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5690016",
+          "published": "Fri, 01 Jan 2027 23:41:04 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
