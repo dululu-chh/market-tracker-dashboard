@@ -1,0 +1,143 @@
+{
+  "retrieved_at": "2027-01-02T11:54:32.866601",
+  "feeds": [
+    {
+      "name": "Reuters Top News",
+      "language": "en",
+      "url": "https://feeds.reuters.com/reuters/topNews",
+      "items": []
+    },
+    {
+      "name": "BBC News - World",
+      "language": "en",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "items": [
+        {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 02 Jan 2027 11:13:58 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+          "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 02 Jan 2027 03:28:53 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+          "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+          "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 02 Jan 2027 06:53:12 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AP News",
+      "language": "en",
+      "url": "https://apnews.com/index.rss",
+      "items": []
+    },
+    {
+      "name": "CNN World",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_world.rss",
+      "items": [
+        {
+          "title": "Markets digest bank earnings after recent turmoil",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
+          "published": "Fri, 14 Apr 2023 20:00:28 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Still haven't filed your taxes? Here's what you need to know",
+          "summary": "So far this tax season, the IRS has received more than 90 million income tax returns for 2022.",
+          "link": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html",
+          "published": "Fri, 14 Apr 2023 20:07:40 GMT",
+          "keywords": []
+        },
+        {
+          "title": "Retail spending fell in March as consumers pull back",
+          "summary": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
+          "link": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
+          "published": "Fri, 14 Apr 2023 14:29:52 GMT",
+          "keywords": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CNN Top Stories",
+      "language": "en",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "items": [
+        {
+          "title": "Some on-air claims about Dominion Voting Systems were false, Fox News acknowledges in statement after deal is announced",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/index.html",
+          "published": "Wed, 19 Apr 2023 12:44:51 GMT",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
+          "summary": "",
+          "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
+          "published": "",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Here are the 20 specific Fox broadcasts and tweets Dominion says were defamatory",
+          "summary": "• Fox-Dominion trial delay 'is not unusual,' judge says • Fox News' defamation battle isn't stopping Trump's election lies",
+          "link": "https://www.cnn.com/2023/04/17/media/dominion-fox-news-allegations/index.html",
+          "published": "Mon, 17 Apr 2023 16:01:11 GMT",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "自由時報國際",
+      "language": "zh",
+      "url": "https://news.ltn.com.tw/rss/world.xml",
+      "items": [
+        {
+          "title": "跨年吃12顆葡萄拚好運卻先送醫？東京一天9人吃年糕慘噎住",
+          "summary": "在台灣，有人響應西班牙過年「吃12顆葡萄」轉運，結果幸運還沒到先送醫。日本正值新年期間，東京都內光是今天（2日）就有9人吃年糕卡喉嚨緊急送醫，東京消防廳呼籲民眾多加留意。  ...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5690386",
+          "published": "Sat, 02 Jan 2027 19:15:26 +0800",
+          "keywords": []
+        },
+        {
+          "title": "中東航運危機升高！美軍暫停護航 伊朗威脅擴及波斯灣、阿曼灣碼頭",
+          "summary": "美國、以色列再度對伊朗發動大規模空襲後，全球能源運輸命脈荷姆茲海峽航運風險再度升高，美軍已暫停協助船隻安全通過海峽，另一方面，伊朗對航運的威脅擴大到波斯灣和阿曼灣，警告這兩處海...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5690405",
+          "published": "Sat, 02 Jan 2027 18:57:18 +0800",
+          "keywords": []
+        },
+        {
+          "title": "不滿手機被沒收！中國高中生持刀砍死老師 牆內消息都被封",
+          "summary": "中國河南省驚傳校園命案！一名高中生疑似不滿手機遭老師沒收，竟趁午休時間持刀砍老師，老師傷重不治。事件曝光後，中國媒體的相關報導都被下架，網路消息目前也都遭到封鎖，截至今（2日）仍...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5690390",
+          "published": "Sat, 02 Jan 2027 18:51:49 +0800",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "聯合報國際",
+      "language": "zh",
+      "url": "https://udn.com/rssfeed/news/1001/6649/1?type=2",
+      "items": []
+    }
+  ]
+}
